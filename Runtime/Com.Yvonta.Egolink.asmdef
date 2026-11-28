@@ -2,7 +2,8 @@
     "name": "Com.Yvonta.Egolink",
     "rootNamespace": "",
     "references": [
-        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:cd0da57754a90f0e1a0430815739a7cc"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

@@ -16,5 +16,8 @@
     "speech-to-text",
     "text-to-speech",
     "llm"
-  ]
+  ],
+  "dependencies": {
+    "com.endel.nativewebsocket": "https://github.com/endel/NativeWebSocket.git#upm-2"
+  }
 }
